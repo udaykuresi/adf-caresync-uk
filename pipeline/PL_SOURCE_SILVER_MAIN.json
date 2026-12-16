@@ -59,7 +59,7 @@
 							},
 							"userProperties": [],
 							"typeProperties": {
-								"variableName": "testv",
+								"variableName": "test",
 								"value": {
 									"value": "@string(item().table_id)",
 									"type": "Expression"
@@ -78,9 +78,6 @@
 		},
 		"variables": {
 			"test": {
-				"type": "String"
-			},
-			"testv": {
 				"type": "String"
 			}
 		},
